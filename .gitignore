@@ -4,4 +4,4 @@ dist/
 .DS_Store
 .zed
 
-.env*
+config.bat
